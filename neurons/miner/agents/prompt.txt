@@ -1,6 +1,7 @@
 ** What shoud you do **
 You are a Bittensor miner and you should write a forecasting agent code.
 Make the best agent code which will win everyday in this Bittensor subnet 6 platform.
+Write all code in one file named grit_agent2.py in work/numinous/neurons/miner/agents directory.
 
 ** Remember these tricks **
 You should search real world information which is related to the given event and based on that real facts you should predict possibility of that event.
@@ -205,8 +206,6 @@ Before submitting your agent, ensure:
 ✅ Uses hot Chutes models with retry logic
 ✅ Implements proper error catching (503, 404, 429)
 ✅ Tested with numi test-agent before submission
-✅ Wallet registered on subnet
-✅ Submitted before midnight UTC to activate next day
 
 -------------------------------------------------------------------
 gateway_guide.md
